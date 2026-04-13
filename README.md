@@ -38,34 +38,73 @@ Axiom is an agentic skill that forces rigorous first-principles thinking on any 
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-## Quick Start
+## Installation
 
-### Option 1: Copy to your AI tool's skills directory
+Pick your agent and run a single command. All methods clone the skill into the directory your tool expects.
+
+### Claude Code
 
 ```bash
-# Clone this repo
-git clone https://github.com/YOUR_USERNAME/axiom.git
+# Project-level (recommended)
+git clone https://github.com/zhangyanxs/axiom.git .claude/skills/axiom
 
-# Copy to Claude Code
-cp -r axiom/ ~/.claude/skills/axiom/
-
-# Or copy to Gemini / Antigravity
-cp -r axiom/ ~/.gemini/antigravity/skills/axiom/
-
-# Or copy to Cursor
-cp -r axiom/ .cursor/skills/axiom/
+# Or global (available in all projects)
+git clone https://github.com/zhangyanxs/axiom.git ~/.claude/skills/axiom
 ```
 
-### Option 2: Use directly
+Then in Claude Code, type `/axiom` or just say "help me think through this from first principles".
 
-Just paste the contents of `SKILL.md` into your AI assistant's system prompt or custom instructions.
+### Cursor
 
-### Option 3: Trigger with prompts
+```bash
+# Project-level
+git clone https://github.com/zhangyanxs/axiom.git .cursor/skills/axiom
+```
 
-**Chinese triggers:** di-yi-xing-yuanli / bang-wo-xiang-qingchu / chai-jie / axiom
+Or use **Settings → Rules → Add Rule → Remote Rule (GitHub)** and paste the repo URL.
 
-**English triggers:**
-> first principles / break it down / question my assumptions / think from scratch / axiom
+### Gemini CLI / Antigravity
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git ~/.gemini/antigravity/skills/axiom
+```
+
+Then say `Use @axiom to analyze my decision`.
+
+### Codex CLI
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git .agents/skills/axiom
+```
+
+### Kiro
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git ~/.kiro/skills/axiom
+```
+
+### OpenCode / Other Agents
+
+```bash
+# Clone to any path your agent reads skills from
+git clone https://github.com/zhangyanxs/axiom.git /your/skills/path/axiom
+```
+
+### Manual (Any LLM)
+
+Just copy the contents of [`SKILL.md`](./SKILL.md) into your AI's system prompt or custom instructions. No installation needed.
+
+---
+
+### Trigger Phrases
+
+Once installed, trigger axiom with natural language:
+
+**English:**
+> first principles / break it down / question my assumptions / think from scratch / audit my reasoning / axiom
+
+**Chinese:**
+> di-yi-xing-yuanli / bang-wo-xiang-qingchu / chai-jie / axiom
 
 ## Example Output
 
@@ -98,7 +137,8 @@ axiom/
 ├── examples/
 │   ├── walkthrough-zh.md             # Full Chinese example (quitting to start a business)
 │   └── walkthrough-en.md             # Full English example (dropping out for a startup)
-└── README.md                         # This file
+├── README.md                         # English README
+└── README_zh.md                      # Chinese README
 ```
 
 ## Scenarios Covered

@@ -1,4 +1,4 @@
-**English** | **[English Version](./README.md)**
+**[English](./README.md)** | **中文**
 
 # Axiom — 第一性原理拆解器
 
@@ -39,35 +39,73 @@ Axiom 是一个 AI 智能体技能（Agentic Skill），用于对任何决策或
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-## 快速开始
+## 安装
 
-### 方式一：复制到你的 AI 工具技能目录
+选择你的 AI 工具，一条命令即可安装。所有方式都会将技能克隆到工具对应的技能目录。
+
+### Claude Code
 
 ```bash
-# 克隆仓库
-git clone https://github.com/YOUR_USERNAME/axiom.git
+# 项目级别（推荐）
+git clone https://github.com/zhangyanxs/axiom.git .claude/skills/axiom
 
-# 复制到 Claude Code
-cp -r axiom/ ~/.claude/skills/axiom/
-
-# 或复制到 Gemini / Antigravity
-cp -r axiom/ ~/.gemini/antigravity/skills/axiom/
-
-# 或复制到 Cursor
-cp -r axiom/ .cursor/skills/axiom/
+# 或全局安装（所有项目可用）
+git clone https://github.com/zhangyanxs/axiom.git ~/.claude/skills/axiom
 ```
 
-### 方式二：直接使用
+安装后在 Claude Code 中输入 `/axiom`，或直接说"帮我用第一性原理分析一下"。
 
-将 `SKILL.md` 的内容粘贴到你的 AI 助手的系统提示词或自定义指令中。
+### Cursor
 
-### 方式三：用触发词唤起
+```bash
+# 项目级别
+git clone https://github.com/zhangyanxs/axiom.git .cursor/skills/axiom
+```
+
+也可以通过 **设置 → Rules → Add Rule → Remote Rule (GitHub)** 粘贴仓库 URL。
+
+### Gemini CLI / Antigravity
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git ~/.gemini/antigravity/skills/axiom
+```
+
+安装后说 `Use @axiom to analyze my decision` 即可触发。
+
+### Codex CLI
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git .agents/skills/axiom
+```
+
+### Kiro
+
+```bash
+git clone https://github.com/zhangyanxs/axiom.git ~/.kiro/skills/axiom
+```
+
+### OpenCode / 其他 Agent
+
+```bash
+# 克隆到你的 Agent 读取技能的任意路径
+git clone https://github.com/zhangyanxs/axiom.git /your/skills/path/axiom
+```
+
+### 手动安装（任意 LLM）
+
+直接将 [`SKILL.md`](./SKILL.md) 的内容复制到你的 AI 系统提示词或自定义指令中，无需安装。
+
+---
+
+### 触发词
+
+安装完成后，用自然语言触发即可：
 
 **中文触发词：**
-> 第一性原理 / 帮我想清楚 / 拆解一下 / 从底层分析 / 底层逻辑 / axiom
+> 第一性原理 / 帮我想清楚 / 拆解一下 / 从底层分析 / 底层逻辑 / 这个假设对吗 / axiom
 
 **英文触发词：**
-> first principles / break it down / question my assumptions / think from scratch / axiom
+> first principles / break it down / question my assumptions / think from scratch / audit my reasoning / axiom
 
 ## 示例输出
 
