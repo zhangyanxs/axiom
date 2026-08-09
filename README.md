@@ -1,3 +1,5 @@
+
+
 **[Chinese / 中文](./README_zh.md)** | **English**
 
 # Axiom — First-Principles Assumption Auditor
@@ -104,7 +106,7 @@ Once installed, trigger axiom with natural language:
 > first principles / break it down / question my assumptions / think from scratch / audit my reasoning / axiom
 
 **Chinese:**
-> di-yi-xing-yuanli / bang-wo-xiang-qingchu / chai-jie / axiom
+> 第一性原理 / 帮我想清楚 / 拆解一下 / axiom
 
 ## Example Output
 
